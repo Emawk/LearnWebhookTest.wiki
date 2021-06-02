@@ -1,1 +1,1 @@
-Welcome to the LearnWebhookTest wiki! First text added, Testing Webhook
+Welcome to the LearnWebhookTest wiki! Testing Webhook events
